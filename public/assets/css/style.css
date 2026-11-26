@@ -384,3 +384,7 @@ button { font: inherit; }
 .mark, .foot__big svg { fill: currentColor; }
 .nav__mark { width: 22px; }
 .badge__mark { width: 32%; }
+
+/* Logo nuovo (linee sottili): un filo di spessore in più dove è piccolo */
+.nav__mark, .band__mark, .badge__mark, .map__mark, .riflesso__mark, .nf__mark { stroke: currentColor; stroke-width: 4; stroke-linejoin: round; }
+.nav__mark { width: 24px; }
