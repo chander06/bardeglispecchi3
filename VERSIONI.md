@@ -20,3 +20,4 @@ Indirizzo: https://bardeglispecchi3.yuvraj-chander.workers.dev
 - Orari: tutti i giorni 6:00–22:00 (info, footer, dati strutturati); orologio della giornata ora va dalle 6 alle 22
 - Tolta la voce REA (ditta individuale): nessun segnaposto rimasto
 - 2026-11-26: nuovo logo ufficiale (specchio con riflesso a linea, senza monogramma) vettorizzato in sprite, favicon, icona iPhone e anteprima social; QR e cartoncino menu rifatti
+- Logo rinominato (logo-sprite-2.svg) e favicon con ?v=2: i browser che avevano in cache il vecchio monogramma BS ora scaricano il logo nuovo
